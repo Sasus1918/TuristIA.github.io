@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TuristIA - Plataforma de Turismo Virtual Colombiano</title>
+    <meta name="description" content="Descubre Colombia con Inteligencia Artificial. Plataforma que combina estrategias neurolingüísticas con IA para experiencias turísticas virtuales.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <h2>TuristIA</h2>
+            </div>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#inicio" class="nav__link active-link">Inicio</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#destinos" class="nav__link">Destinos</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#juegos" class="nav__link">Juegos</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#herramientas" class="nav__link">Herramientas</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#metodologia" class="nav__link">Metodología</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contacto" class="nav__link">Contacto</a>
+                    </li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main -->
+    <main class="main">
+        <!-- Home -->
+        <section class="home section" id="inicio">
+            <div class="container">
+                <div class="home__container">
+                    <div class="home__data">
+                        <h1 class="home__title">TuristIA: Descubre Colombia con Inteligencia Artificial</h1>
+                        <p class="home__description">
+                            Explora las maravillas de Colombia a través de nuestra plataforma innovadora que combina estrategias neurolingüísticas con inteligencia artificial para crear experiencias turísticas virtuales únicas e inmersivas.
+                        </p>
+                        <a href="#destinos" class="btn btn--primary">Comenzar Exploración</a>
+                    </div>
+                </div>
+
+                <!-- Estadísticas -->
+                <div class="stats">
+                    <div class="stats__container">
+                        <div class="stats__item">
+                            <h3 class="stats__number">6</h3>
+                            <p class="stats__text">Regiones de Colombia</p>
+                        </div>
+                        <div class="stats__item">
+                            <h3 class="stats__number">12+</h3>
+                            <p class="stats__text">Destinos Destacados</p>
+                        </div>
+                        <div class="stats__item">
+                            <h3 class="stats__number">15+</h3>
+                            <p class="stats__text">Preguntas Quiz</p>
+                        </div>
+                        <div class="stats__item">
+                            <h3 class="stats__number">6</h3>
+                            <p class="stats__text">Herramientas VR</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Regiones Preview -->
+                <div class="regions-preview">
+                    <h2 class="section__title">Explora las Regiones de Colombia</h2>
+                    <div class="regions__grid">
+                        <div class="region__card" data-region="caribe">
+                            <h3>Región Caribe</h3>
+                            <p>Costas paradisíacas y ciudades coloniales</p>
+                        </div>
+                        <div class="region__card" data-region="andina">
+                            <h3>Región Andina</h3>
+                            <p>Montañas majestuosas y cultura cafetera</p>
+                        </div>
+                        <div class="region__card" data-region="pacifica">
+                            <h3>Región Pacífica</h3>
+                            <p>Biodiversidad y ballenas jorobadas</p>
+                        </div>
+                        <div class="region__card" data-region="orinoquia">
+                            <h3>Región Orinoquía</h3>
+                            <p>Llanos infinitos y ríos de colores</p>
+                        </div>
+                        <div class="region__card" data-region="amazonia">
+                            <h3>Región Amazonía</h3>
+                            <p>Pulmón del mundo y biodiversidad única</p>
+                        </div>
+                        <div class="region__card" data-region="insular">
+                            <h3>Región Insular</h3>
+                            <p>Islas paradisíacas y mar de siete colores</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Destinos -->
+        <section class="destinations section" id="destinos">
+            <div class="container">
+                <h2 class="section__title">Destinos por Regiones</h2>
+                <p class="section__description">
+                    Descubre los destinos más espectaculares de Colombia organizados por regiones geográficas
+                </p>
+
+                <!-- Filtros -->
+                <div class="filters">
+                    <button class="filter__btn active" data-filter="all">Todas las Regiones</button>
+                    <button class="filter__btn" data-filter="caribe">Caribe</button>
+                    <button class="filter__btn" data-filter="andina">Andina</button>
+                    <button class="filter__btn" data-filter="orinoquia">Orinoquía</button>
+                    <button class="filter__btn" data-filter="pacifica">Pacífica</button>
+                    <button class="filter__btn" data-filter="amazonia">Amazonía</button>
+                    <button class="filter__btn" data-filter="insular">Insular</button>
+                </div>
+
+                <!-- Destinos Grid -->
+                <div class="destinations__grid" id="destinations-grid">
+                    <!-- Región Caribe -->
+                    <div class="destination__card" data-category="caribe">
+                        <div class="destination__header">
+                            <h3 class="destination__title">Cartagena de Indias</h3>
+                            <span class="destination__region">Región Caribe</span>
+                        </div>
+                        <div class="destination__content">
+                            <p class="destination__description">
+                                Ciudad colonial amurallada con arquitectura española excepcional, declarada Patrimonio de la Humanidad por UNESCO en 1984. Fundada el 1 de junio de 1533 por Pedro de Heredia.
+                            </p>
+                            <div class="destination__details">
+                                <div class="detail__item">
+                                    <i class="fas fa-mountain"></i>
+                                    <span>Altitud: 2 metros</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-thermometer-half"></i>
+                                    <span>Temperatura: 27°C</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-award"></i>
+                                    <span>UNESCO 1984</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Mejor época: Dic-Mar</span>
+                                </div>
+                            </div>
+                            <div class="destination__activities">
+                                <span class="activity__tag">Tours históricos</span>
+                                <span class="activity__tag">Playas</span>
+                                <span class="activity__tag">Gastronomía</span>
+                                <span class="activity__tag">Vida nocturna</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="destination__card" data-category="caribe">
+                        <div class="destination__header">
+                            <h3 class="destination__title">Parque Nacional Tayrona</h3>
+                            <span class="destination__region">Región Caribe</span>
+                        </div>
+                        <div class="destination__content">
+                            <p class="destination__description">
+                                Santuario natural de 15,000 hectáreas que alberga formaciones coralinas excepcionales y fauna endémica. Declarado Reserva de la Biosfera por UNESCO en 1979.
+                            </p>
+                            <div class="destination__details">
+                                <div class="detail__item">
+                                    <i class="fas fa-mountain"></i>
+                                    <span>Altitud: 0-900 metros</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-thermometer-half"></i>
+                                    <span>Temperatura: 28°C</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-leaf"></i>
+                                    <span>15,000 hectáreas</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Mejor época: Dic-Mar, Jul-Ago</span>
+                                </div>
+                            </div>
+                            <div class="destination__activities">
+                                <span class="activity__tag">Senderismo</span>
+                                <span class="activity__tag">Playas</span>
+                                <span class="activity__tag">Buceo</span>
+                                <span class="activity__tag">Observación fauna</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="destination__card" data-category="caribe">
+                        <div class="destination__header">
+                            <h3 class="destination__title">La Guajira - Cabo de la Vela</h3>
+                            <span class="destination__region">Región Caribe</span>
+                        </div>
+                        <div class="destination__content">
+                            <p class="destination__description">
+                                Territorio ancestral Wayuu donde el desierto se encuentra con el mar. Paisaje único de dunas, sal y cultura indígena milenaria.
+                            </p>
+                            <div class="destination__details">
+                                <div class="detail__item">
+                                    <i class="fas fa-mountain"></i>
+                                    <span>Altitud: 0-200 metros</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-thermometer-half"></i>
+                                    <span>Temperatura: 30°C</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-users"></i>
+                                    <span>Cultura Wayuu</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Todo el año</span>
+                                </div>
+                            </div>
+                            <div class="destination__activities">
+                                <span class="activity__tag">Cultura indígena</span>
+                                <span class="activity__tag">Kitesurf</span>
+                                <span class="activity__tag">Flamingos</span>
+                                <span class="activity__tag">Sal marina</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Región Andina -->
+                    <div class="destination__card" data-category="andina">
+                        <div class="destination__header">
+                            <h3 class="destination__title">Valle del Cocora</h3>
+                            <span class="destination__region">Región Andina</span>
+                        </div>
+                        <div class="destination__content">
+                            <p class="destination__description">
+                                Parte del Paisaje Cultural Cafetero declarado Patrimonio UNESCO en 2011. Alberga las palmas de cera más altas del mundo, alcanzando hasta 60 metros de altura.
+                            </p>
+                            <div class="destination__details">
+                                <div class="detail__item">
+                                    <i class="fas fa-mountain"></i>
+                                    <span>Altitud: 1,800-2,400m</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-thermometer-half"></i>
+                                    <span>Temperatura: 18°C</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-award"></i>
+                                    <span>UNESCO 2011</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Todo el año</span>
+                                </div>
+                            </div>
+                            <div class="destination__activities">
+                                <span class="activity__tag">Senderismo</span>
+                                <span class="activity__tag">Fotografía</span>
+                                <span class="activity__tag">Cabalgatas</span>
+                                <span class="activity__tag">Observación aves</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="destination__card" data-category="andina">
+                        <div class="destination__header">
+                            <h3 class="destination__title">Villa de Leyva</h3>
+                            <span class="destination__region">Región Andina</span>
+                        </div>
+                        <div class="destination__content">
+                            <p class="destination__description">
+                                Pueblo colonial fundado en 1572, testimonio viviente de la arquitectura colonial española. Su Plaza Mayor empedrada de 14,000 m² es una de las más grandes de América.
+                            </p>
+                            <div class="destination__details">
+                                <div class="detail__item">
+                                    <i class="fas fa-mountain"></i>
+                                    <span>Altitud: 2,149 metros</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-thermometer-half"></i>
+                                    <span>Temperatura: 17°C</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>Fundado: 1572</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Todo el año</span>
+                                </div>
+                            </div>
+                            <div class="destination__activities">
+                                <span class="activity__tag">Tours históricos</span>
+                                <span class="activity__tag">Paleontología</span>
+                                <span class="activity__tag">Gastronomía</span>
+                                <span class="activity__tag">Festivales</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Región Orinoquía -->
+                    <div class="destination__card" data-category="orinoquia">
+                        <div class="destination__header">
+                            <h3 class="destination__title">Caño Cristales</h3>
+                            <span class="destination__region">Región Orinoquía</span>
+                        </div>
+                        <div class="destination__content">
+                            <p class="destination__description">
+                                Conocido como 'el río de cinco colores', debe su coloración única a la planta endémica Macarenia clavigera. Las rocas son estimadas como las más antiguas del planeta con 1,200 millones de años.
+                            </p>
+                            <div class="destination__details">
+                                <div class="detail__item">
+                                    <i class="fas fa-mountain"></i>
+                                    <span>Altitud: 350 metros</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-rock"></i>
+                                    <span>1,200 millones años</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                    <span>Acceso difícil</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Jun-Nov (mejor Jul-Nov)</span>
+                                </div>
+                            </div>
+                            <div class="destination__activities">
+                                <span class="activity__tag">Fotografía</span>
+                                <span class="activity__tag">Senderismo ecológico</span>
+                                <span class="activity__tag">Observación natural</span>
+                                <span class="activity__tag">Geología</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="destination__card" data-category="orinoquia">
+                        <div class="destination__header">
+                            <h3 class="destination__title">Cerros de Mavecure</h3>
+                            <span class="destination__region">Región Orinoquía</span>
+                        </div>
+                        <div class="destination__content">
+                            <p class="destination__description">
+                                Monolitos de cuarcita de 360 metros de altura que emergen de la selva amazónica. Parte del Escudo Guayanés y territorio sagrado del pueblo Puinave.
+                            </p>
+                            <div class="destination__details">
+                                <div class="detail__item">
+                                    <i class="fas fa-mountain"></i>
+                                    <span>Altura: 360 metros</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-rock"></i>
+                                    <span>Cuarcita milenaria</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-users"></i>
+                                    <span>Territorio Puinave</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Dic-Mar</span>
+                                </div>
+                            </div>
+                            <div class="destination__activities">
+                                <span class="activity__tag">Escalada</span>
+                                <span class="activity__tag">Cultura indígena</span>
+                                <span class="activity__tag">Aventura</span>
+                                <span class="activity__tag">Fotografía</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Región Pacífica -->
+                    <div class="destination__card" data-category="pacifica">
+                        <div class="destination__header">
+                            <h3 class="destination__title">Nuquí</h3>
+                            <span class="destination__region">Región Pacífica</span>
+                        </div>
+                        <div class="destination__content">
+                            <p class="destination__description">
+                                Destino privilegiado para el avistamiento de ballenas jorobadas entre julio y octubre. Combina selva chocoana virgen con aguas termales naturales.
+                            </p>
+                            <div class="destination__details">
+                                <div class="detail__item">
+                                    <i class="fas fa-mountain"></i>
+                                    <span>Altitud: 0-50 metros</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-thermometer-half"></i>
+                                    <span>Temperatura: 26°C</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-water"></i>
+                                    <span>Aguas termales</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Jul-Oct (ballenas)</span>
+                                </div>
+                            </div>
+                            <div class="destination__activities">
+                                <span class="activity__tag">Avistamiento ballenas</span>
+                                <span class="activity__tag">Aguas termales</span>
+                                <span class="activity__tag">Selva tropical</span>
+                                <span class="activity__tag">Pesca artesanal</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="destination__card" data-category="pacifica">
+                        <div class="destination__header">
+                            <h3 class="destination__title">Bahía Solano</h3>
+                            <span class="destination__region">Región Pacífica</span>
+                        </div>
+                        <div class="destination__content">
+                            <p class="destination__description">
+                                Santuario marino donde las tortugas golfinas anidan en playas vírgenes. Manglares extensos y excepcional biodiversidad marina del Pacífico colombiano.
+                            </p>
+                            <div class="destination__details">
+                                <div class="detail__item">
+                                    <i class="fas fa-mountain"></i>
+                                    <span>Altitud: 0-100 metros</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-thermometer-half"></i>
+                                    <span>Temperatura: 27°C</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-leaf"></i>
+                                    <span>Manglares extensos</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Jul-Nov (tortugas)</span>
+                                </div>
+                            </div>
+                            <div class="destination__activities">
+                                <span class="activity__tag">Tortugas marinas</span>
+                                <span class="activity__tag">Manglares</span>
+                                <span class="activity__tag">Pesca deportiva</span>
+                                <span class="activity__tag">Buceo</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Región Amazonía -->
+                    <div class="destination__card" data-category="amazonia">
+                        <div class="destination__header">
+                            <h3 class="destination__title">Leticia</h3>
+                            <span class="destination__region">Región Amazonía</span>
+                        </div>
+                        <div class="destination__content">
+                            <p class="destination__description">
+                                Puerta de entrada al Amazonas colombiano. Alberga 430 especies de mamíferos y más de 1,300 especies de aves en el ecosistema más biodiverso del planeta.
+                            </p>
+                            <div class="destination__details">
+                                <div class="detail__item">
+                                    <i class="fas fa-mountain"></i>
+                                    <span>Altitud: 96 metros</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-thermometer-half"></i>
+                                    <span>Temperatura: 27°C</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-paw"></i>
+                                    <span>430 especies mamíferos</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Jun-Sep (época seca)</span>
+                                </div>
+                            </div>
+                            <div class="destination__activities">
+                                <span class="activity__tag">Observación fauna</span>
+                                <span class="activity__tag">Comunidades indígenas</span>
+                                <span class="activity__tag">Canopy</span>
+                                <span class="activity__tag">Río Amazonas</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="destination__card" data-category="amazonia">
+                        <div class="destination__header">
+                            <h3 class="destination__title">Lago Yahuarcacas</h3>
+                            <span class="destination__region">Región Amazonía</span>
+                        </div>
+                        <div class="destination__content">
+                            <p class="destination__description">
+                                Sistema de lagos interconectados donde habita el delfín rosado amazónico. Territorio de comunidades Ticuna que preservan tradiciones ancestrales.
+                            </p>
+                            <div class="destination__details">
+                                <div class="detail__item">
+                                    <i class="fas fa-mountain"></i>
+                                    <span>Altitud: 80 metros</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-thermometer-half"></i>
+                                    <span>Temperatura: 28°C</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-fish"></i>
+                                    <span>Delfín rosado</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Mar-Sep (aguas bajas)</span>
+                                </div>
+                            </div>
+                            <div class="destination__activities">
+                                <span class="activity__tag">Delfín rosado</span>
+                                <span class="activity__tag">Comunidades Ticuna</span>
+                                <span class="activity__tag">Pesca tradicional</span>
+                                <span class="activity__tag">Victoria amazónica</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Región Insular -->
+                    <div class="destination__card" data-category="insular">
+                        <div class="destination__header">
+                            <h3 class="destination__title">San Andrés</h3>
+                            <span class="destination__region">Región Insular</span>
+                        </div>
+                        <div class="destination__content">
+                            <p class="destination__description">
+                                Isla paradisíaca con el tercer arrecife de coral más extenso del mundo (32 km). Famosa por su "mar de siete colores" y declarada Reserva de Biosfera por UNESCO.
+                            </p>
+                            <div class="destination__details">
+                                <div class="detail__item">
+                                    <i class="fas fa-mountain"></i>
+                                    <span>Altitud: 0-85 metros</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-thermometer-half"></i>
+                                    <span>Temperatura: 28°C</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-award"></i>
+                                    <span>UNESCO Biosfera</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Todo el año</span>
+                                </div>
+                            </div>
+                            <div class="destination__activities">
+                                <span class="activity__tag">Mar siete colores</span>
+                                <span class="activity__tag">Arrecife coral</span>
+                                <span class="activity__tag">Buceo</span>
+                                <span class="activity__tag">Cultura raizal</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="destination__card" data-category="insular">
+                        <div class="destination__header">
+                            <h3 class="destination__title">Providencia</h3>
+                            <span class="destination__region">Región Insular</span>
+                        </div>
+                        <div class="destination__content">
+                            <p class="destination__description">
+                                Isla montañosa coronada por Iron Wood Hill a 360 msnm. Crab Cay y la cultura raizal única crean un ambiente auténtico del Caribe occidental.
+                            </p>
+                            <div class="destination__details">
+                                <div class="detail__item">
+                                    <i class="fas fa-mountain"></i>
+                                    <span>Altitud: 0-360 metros</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-thermometer-half"></i>
+                                    <span>Temperatura: 27°C</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-mountain"></i>
+                                    <span>Iron Wood Hill</span>
+                                </div>
+                                <div class="detail__item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Dic-Abr</span>
+                                </div>
+                            </div>
+                            <div class="destination__activities">
+                                <span class="activity__tag">Crab Cay</span>
+                                <span class="activity__tag">Cultura raizal</span>
+                                <span class="activity__tag">Senderismo</span>
+                                <span class="activity__tag">Snorkeling</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Juegos -->
+        <section class="games section" id="juegos">
+            <div class="container">
+                <h2 class="section__title">Quiz de Conocimientos</h2>
+                <p class="section__description">Pon a prueba tus conocimientos sobre Colombia con nuestro quiz interactivo de múltiples niveles</p>
+
+                <div class="quiz-container">
+                    <div class="quiz-menu" id="quiz-menu">
+                        <div class="quiz-stats">
+                            <div class="stat-item">
+                                <span class="stat-label">Mejor Puntuación:</span>
+                                <span class="stat-value" id="best-score">0</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Clasificación:</span>
+                                <span class="stat-value" id="classification">Básico</span>
+                            </div>
+                        </div>
+
+                        <div class="level-selection">
+                            <h3>Selecciona el Nivel de Dificultad</h3>
+                            <div class="levels">
+                                <div class="level-card" onclick="startQuiz('facil')">
+                                    <h4>Fácil</h4>
+                                    <p>5 preguntas • 1 punto c/u • 30 segundos</p>
+                                    <span class="level-badge">Principiante</span>
+                                </div>
+                                <div class="level-card" onclick="startQuiz('intermedio')">
+                                    <h4>Intermedio</h4>
+                                    <p>5 preguntas • 2 puntos c/u • 45 segundos</p>
+                                    <span class="level-badge">Explorador</span>
+                                </div>
+                                <div class="level-card" onclick="startQuiz('dificil')">
+                                    <h4>Difícil</h4>
+                                    <p>5 preguntas • 3 puntos c/u • 60 segundos</p>
+                                    <span class="level-badge">Experto</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quiz-game" id="quiz-game" style="display: none;">
+                        <div class="quiz-header">
+                            <div class="quiz-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" id="progress-fill"></div>
+                                </div>
+                                <span class="progress-text" id="progress-text">1/5</span>
+                            </div>
+                            <div class="quiz-timer">
+                                <i class="fas fa-clock"></i>
+                                <span id="timer">30</span>
+                            </div>
+                            <div class="quiz-score">
+                                <span>Puntaje: <strong id="current-score">0</strong></span>
+                            </div>
+                        </div>
+
+                        <div class="question-container">
+                            <h3 class="question" id="question-text"></h3>
+                            <div class="options" id="options-container"></div>
+                        </div>
+
+                        <div class="quiz-controls">
+                            <button class="btn btn--secondary" onclick="endQuiz()">Terminar Quiz</button>
+                        </div>
+                    </div>
+
+                    <div class="quiz-results" id="quiz-results" style="display: none;">
+                        <div class="results-content">
+                            <h3>¡Quiz Completado!</h3>
+                            <div class="final-stats">
+                                <div class="stat-circle">
+                                    <span class="score-number" id="final-score">0</span>
+                                    <span class="score-total">/ 30</span>
+                                </div>
+                                <div class="results-info">
+                                    <p class="results-classification" id="results-classification"></p>
+                                    <p class="results-message" id="results-message"></p>
+                                </div>
+                            </div>
+                            <div class="results-actions">
+                                <button class="btn btn--primary" onclick="resetQuiz()">Intentar de Nuevo</button>
+                                <button class="btn btn--secondary" onclick="backToMenu()">Cambiar Nivel</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Herramientas -->
+        <section class="tools section" id="herramientas">
+            <div class="container">
+                <h2 class="section__title">Herramientas para Tours Virtuales</h2>
+                <p class="section__description">
+                    Descubre las mejores plataformas para crear experiencias virtuales inmersivas organizadas por nivel técnico
+                </p>
+
+                <div class="tools-grid">
+                    <!-- Principiantes -->
+                    <div class="tool-category">
+                        <h3 class="category-title">
+                            <i class="fas fa-seedling"></i>
+                            Principiantes
+                        </h3>
+                        <div class="tools-list">
+                            <div class="tool-card">
+                                <div class="tool-header">
+                                    <h4>Kuula</h4>
+                                    <span class="tool-price">Gratis</span>
+                                </div>
+                                <p class="tool-description">Plataforma líder para tours virtuales con editor intuitivo y funcionalidades VR</p>
+                                <div class="tool-features">
+                                    <span class="feature-tag">Editor simple</span>
+                                    <span class="feature-tag">Hotspots interactivos</span>
+                                    <span class="feature-tag">VR compatible</span>
+                                    <span class="feature-tag">Optimización móvil</span>
+                                </div>
+                                <a href="https://kuula.co" target="_blank" class="btn btn--primary">Visitar Kuula</a>
+                            </div>
+
+                            <div class="tool-card">
+                                <div class="tool-header">
+                                    <h4>Google Street View Studio</h4>
+                                    <span class="tool-price">Gratis</span>
+                                </div>
+                                <p class="tool-description">Integración directa con Google Maps para distribución masiva de tours 360°</p>
+                                <div class="tool-features">
+                                    <span class="feature-tag">Integración Google Maps</span>
+                                    <span class="feature-tag">Distribución masiva</span>
+                                    <span class="feature-tag">Fácil publicación</span>
+                                    <span class="feature-tag">Sin costo</span>
+                                </div>
+                                <a href="https://www.google.com/streetview/publish/" target="_blank" class="btn btn--primary">Visitar Google SV</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Intermedios -->
+                    <div class="tool-category">
+                        <h3 class="category-title">
+                            <i class="fas fa-chart-line"></i>
+                            Intermedios
+                        </h3>
+                        <div class="tools-list">
+                            <div class="tool-card">
+                                <div class="tool-header">
+                                    <h4>CloudPano</h4>
+                                    <span class="tool-price">$49/mes</span>
+                                </div>
+                                <p class="tool-description">Proceso simplificado de tres pasos con capacidades de videoconferencia 360°</p>
+                                <div class="tool-features">
+                                    <span class="feature-tag">Proceso 3 pasos</span>
+                                    <span class="feature-tag">Videoconferencia 360°</span>
+                                    <span class="feature-tag">CMS integrado</span>
+                                    <span class="feature-tag">Fácil manejo</span>
+                                </div>
+                                <a href="https://es.cloudpano.com" target="_blank" class="btn btn--primary">Visitar CloudPano</a>
+                            </div>
+
+                            <div class="tool-card">
+                                <div class="tool-header">
+                                    <h4>Panoee</h4>
+                                    <span class="tool-price">Freemium</span>
+                                </div>
+                                <p class="tool-description">Plataforma con opciones gratuitas y premium, CMS integrado para gestión completa</p>
+                                <div class="tool-features">
+                                    <span class="feature-tag">Plan gratuito</span>
+                                    <span class="feature-tag">Opciones premium</span>
+                                    <span class="feature-tag">CMS integrado</span>
+                                    <span class="feature-tag">Análisis detallado</span>
+                                </div>
+                                <a href="https://panoee.com" target="_blank" class="btn btn--primary">Visitar Panoee</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Avanzados -->
+                    <div class="tool-category">
+                        <h3 class="category-title">
+                            <i class="fas fa-rocket"></i>
+                            Avanzados
+                        </h3>
+                        <div class="tools-list">
+                            <div class="tool-card">
+                                <div class="tool-header">
+                                    <h4>Marzipano</h4>
+                                    <span class="tool-price">Gratis (Open Source)</span>
+                                </div>
+                                <p class="tool-description">Framework JavaScript de código abierto para control total con HTML/JS</p>
+                                <div class="tool-features">
+                                    <span class="feature-tag">Código abierto</span>
+                                    <span class="feature-tag">Control total HTML/JS</span>
+                                    <span class="feature-tag">Sin marca comercial</span>
+                                    <span class="feature-tag">Personalización completa</span>
+                                </div>
+                                <a href="https://www.marzipano.net" target="_blank" class="btn btn--primary">Visitar Marzipano</a>
+                            </div>
+
+                            <div class="tool-card">
+                                <div class="tool-header">
+                                    <h4>3DVista</h4>
+                                    <span class="tool-price">€499</span>
+                                </div>
+                                <p class="tool-description">Solución profesional con tours ilimitados y capacidades avanzadas de personalización</p>
+                                <div class="tool-features">
+                                    <span class="feature-tag">Tours ilimitados</span>
+                                    <span class="feature-tag">Nivel profesional</span>
+                                    <span class="feature-tag">Personalización avanzada</span>
+                                    <span class="feature-tag">Soporte técnico</span>
+                                </div>
+                                <a href="https://www.3dvista.com" target="_blank" class="btn btn--primary">Visitar 3DVista</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Metodología -->
+        <section class="methodology section" id="metodologia">
+            <div class="container">
+                <h2 class="section__title">Metodología Neurolingüística</h2>
+                <p class="section__description">
+                    Conoce las estrategias científicas que implementamos para optimizar el aprendizaje y la experiencia turística virtual
+                </p>
+
+                <div class="methodology-grid">
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>Sistemas VAK</h3>
+                        <p>Implementamos estrategias Visual, Auditiva y Kinestésica para adaptar el contenido al estilo de aprendizaje predominante de cada usuario, maximizando la retención de información turística.</p>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Anclaje Emocional</h3>
+                        <p>Utilizamos técnicas de anclaje emocional para crear conexiones profundas entre las experiencias virtuales y las emociones positivas, generando recuerdos duraderos de los destinos.</p>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fas fa-repeat"></i>
+                        </div>
+                        <h3>Repetición Espacial SM2</h3>
+                        <p>Aplicamos algoritmos SM2 para la repetición espaciada del contenido, asegurando que los conocimientos adquiridos sobre destinos colombianos se consoliden en la memoria a largo plazo.</p>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Microaprendizajes</h3>
+                        <p>Estructuramos el contenido en sesiones de 3-7 minutos, siguiendo principios neurocientíficos para mantener la atención y facilitar la asimilación de información cultural y geográfica.</p>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>Estimulación Multisensorial</h3>
+                        <p>Combinamos estímulos visuales, auditivos y táctiles para crear experiencias inmersivas que activan múltiples áreas cerebrales, mejorando la codificación y recuperación de información.</p>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>Gamificación Inteligente</h3>
+                        <p>Implementamos sistemas de insignias, puntuaciones y desafíos que activan circuitos de recompensa cerebral, motivando la exploración continua de la diversidad colombiana.</p>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fas fa-user-cog"></i>
+                        </div>
+                        <h3>Personalización IA</h3>
+                        <p>Utilizamos inteligencia artificial para adaptar rutas, contenidos y experiencias según el perfil cognitivo y preferencias de cada usuario, optimizando el proceso de descubrimiento.</p>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Aprendizaje Significativo</h3>
+                        <p>Conectamos nuevos conocimientos con experiencias previas del usuario, creando redes conceptuales sólidas que facilitan la comprensión profunda de la cultura y geografía colombiana.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section class="contact section" id="contacto">
+            <div class="container">
+                <h2 class="section__title">Contacto</h2>
+                <p class="section__description">
+                    Conecta con nosotros para más información sobre TuristIA o colaboraciones educativas
+                </p>
+
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Desarrollador</h3>
+                                <p>Francois Tromp</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Correos Electrónicos</h3>
+                                <p>Sasus1810@hotmail.com</p>
+                                <p>Francoisltromp@liceofesan.edu.co</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Encuéntranos</h3>
+                                <a href="https://www.liceofesan.edu.co/" target="_blank">www.liceofesan.edu.co</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Horarios de Atención</h3>
+                                <p>Lunes a Viernes</p>
+                                <p>8:00 AM - 6:00 PM (GMT-5)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form">
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Nombre Completo</label>
+                                <input type="text" id="name" class="form-control" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">Correo Electrónico</label>
+                                <input type="email" id="email" class="form-control" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Asunto</label>
+                                <select id="subject" class="form-control" required>
+                                    <option value="">Selecciona un asunto</option>
+                                    <option value="informacion">Información General</option>
+                                    <option value="colaboracion">Colaboración Educativa</option>
+                                    <option value="tecnico">Soporte Técnico</option>
+                                    <option value="sugerencias">Sugerencias</option>
+                                    <option value="otros">Otros</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-label">Mensaje</label>
+                                <textarea id="message" class="form-control" rows="5" required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn--primary btn--full-width">Enviar Mensaje</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TuristIA</h3>
+                    <p>Plataforma de Turismo Virtual Colombiano que combina Inteligencia Artificial con estrategias neurolingüísticas para experiencias inmersivas de aprendizaje.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#destinos">Destinos</a></li>
+                        <li><a href="#juegos">Quiz</a></li>
+                        <li><a href="#herramientas">Herramientas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><a href="#metodologia">Metodología</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                        <li><a href="https://www.liceofesan.edu.co/" target="_blank">Liceo FESAN</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TuristIA - Francois Tromp. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
